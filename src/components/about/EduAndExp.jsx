@@ -13,6 +13,29 @@ const EduAndExp = () => {
               <div className="eduction-card edu-card-one dark-edu-card">
                 <div className="year-edu-className">
                   <div className="educ-year">
+                    AUG 2026 – DEC 2026 : Forward Deployed Engineer (FDE)
+                  </div>
+                  <p className="about-edu-title sm-md-font w-text inter-font-500 mb-0">
+                    Wells Fargo (Persistence)
+                  </p>
+                </div>
+                <div className="about-desc sm-font-two inter-font-400 dark-sec-color">
+                  <ul>
+                    <li>
+                      Embedded with Wells Fargo business and engineering teams to scope, prototype, and deploy production GenAI and agentic workflows directly against client use cases.
+                    </li>
+                    <li>
+                      Integrated LLM agents and RAG pipelines with Wells Fargo’s internal data platforms, APIs, and enterprise SSO while meeting banking security, compliance, and model-risk requirements.
+                    </li>
+                    <li>
+                      Served as the technical bridge between client stakeholders and product teams, translating field feedback into roadmap features and driving solutions from pilot to production rollout.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div className="eduction-card edu-card-one dark-edu-card">
+                <div className="year-edu-className">
+                  <div className="educ-year">
                     JUL 2025 – JUL 2026 : Lead AI Consultant &amp; Enterprise Architect
                   </div>
                   <p className="about-edu-title sm-md-font w-text inter-font-500 mb-0">
