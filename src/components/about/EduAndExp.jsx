@@ -13,6 +13,16 @@ const EduAndExp = () => {
               <div className="eduction-card edu-card-one dark-edu-card">
                 <div className="year-edu-className">
                   <div className="educ-year">
+                    DEC 2026 – PRESENT : Manager
+                  </div>
+                  <p className="about-edu-title sm-md-font w-text inter-font-500 mb-0">
+                    PwC
+                  </p>
+                </div>
+              </div>
+              <div className="eduction-card edu-card-one dark-edu-card">
+                <div className="year-edu-className">
+                  <div className="educ-year">
                     AUG 2026 – DEC 2026 : Forward Deployed Engineer (FDE)
                   </div>
                   <p className="about-edu-title sm-md-font w-text inter-font-500 mb-0">
